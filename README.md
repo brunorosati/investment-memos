@@ -14,6 +14,7 @@ I write these to be checkable. A reader with the memo, a calculator, and thirty 
 |---|---|---|---|
 | 2026-09-08 | [Sierra vs. Decagon](memos/2026-09-sierra-decagon/README.md) | Comparative, private | Do not invest, both, at current marks |
 | 2026-09-01 | [Planet Labs (NYSE: PL)](memos/2026-09-planet-labs/README.md) | Single public, with DCF | Do not invest at roughly $22 |
+| 2026-06-13 | [Brex, Inc.](memos/2026-06-brex/README.md) | Private, post-exit retrospective | Do not invest at $12.3B peak; $5.15B Capital One exit validates the skeptical read |
 
 Each folder holds the memo, a source list with confidence tiers and a register of what I could not find, and the charts as committed PNGs.
 
@@ -25,7 +26,7 @@ Sources are tiered HIGH, MEDIUM or LOW. A LOW source, meaning vendor-authored co
 
 Private marks get compared to revenue at the date the mark was set, not to today's revenue, and every mark gets tested against an external clearing price: an actual acquisition, a public comp set, or a secondary. A private valuation validated only by other private valuations is circular.
 
-The default stance is that a company is not investable until the data says otherwise. Both memos here reach a negative verdict, which reflects two names priced for perfection in 2026 rather than a house view that everything is overvalued.
+The default stance is that a company is not investable until the data says otherwise. All three memos here reach a negative verdict, which reflects two public names priced for perfection in 2026 and one 2022-vintage private mark that returned 42 percent of peak at exit, rather than a house view that everything is overvalued.
 
 ## What I'd Build Next
 
