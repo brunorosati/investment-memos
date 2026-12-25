@@ -1,0 +1,16 @@
+﻿issuer,rule,metric,slot
+INFY,Control,control,INFY.2025.control
+TCS,DE,short,TCS.2025.short
+TCS,DE,long,TCS.2025.long
+TCS,DE,lease_s,TCS.2025.lease_s
+TCS,DE,lease_l,TCS.2025.lease_l
+TCS,Control,control,TCS.2025.control
+TCS,Cash,cfo,TCS.2025.cfo
+ASIANPAINT,Control,control,ASIANPAINT.2025.control
+TATASTEEL,Control,control,TATASTEEL.2025.control
+MARUTI,DE,short,MARUTI.2025.short
+MARUTI,DE,long,MARUTI.2025.long
+MARUTI,Control,control,MARUTI.2025.control
+BAJAJ-AUTO,DE,lease_s,BAJAJ-AUTO.2025.lease_s
+BAJAJ-AUTO,DE,lease_l,BAJAJ-AUTO.2025.lease_l
+BAJAJ-AUTO,Control,control,BAJAJ-AUTO.2025.control

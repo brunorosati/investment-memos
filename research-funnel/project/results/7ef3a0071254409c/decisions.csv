@@ -1,0 +1,10 @@
+﻿issuer,outcome,reason,other,de_x,roe_pct,margin_pct,prior_pct,trend_pp,cash_x
+WIPRO,ADVANCE,Diligence,,0.2318,16.65,16.98,15.16,1.82,1.2898
+HCLTECH,ADVANCE,Diligence,,0.0901,25.22,18.30,18.22,0.08,1.2801
+INFY,HOLD_REVIEW,Control,,0.0859,29.05,21.12,20.66,0.46,1.3771
+TCS,HOLD_REVIEW,DE,"Control, Cash",,51.15,24.35,24.22,0.13,
+ASIANPAINT,REJECT,Margin,"Trend, Control",0.1181,19.24,14.69,18.97,-4.28,1.2063
+TATASTEEL,REJECT,DE,"ROE, Margin, Control",1.0398,3.73,6.81,5.42,1.39,6.8738
+MARUTI,REJECT,Margin,"DE, Control",,15.95,9.51,9.35,0.16,1.1128
+BAJAJ-AUTO,HOLD_REVIEW,DE,"Control, Cash",,22.84,19.71,18.71,1.00,-0.1919
+HDFCBANK,OUT_OF_SCOPE,Banking,,,,,,,

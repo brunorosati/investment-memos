@@ -1,0 +1,448 @@
+{
+  "stage_counts": [
+    {
+      "stage": 1,
+      "outcome": "ELIGIBLE",
+      "n": 8
+    },
+    {
+      "stage": 1,
+      "outcome": "OUT_OF_SCOPE",
+      "n": 1
+    },
+    {
+      "stage": 2,
+      "outcome": "ADVANCE",
+      "n": 2
+    },
+    {
+      "stage": 2,
+      "outcome": "HOLD_REVIEW",
+      "n": 3
+    },
+    {
+      "stage": 2,
+      "outcome": "REJECT",
+      "n": 3
+    },
+    {
+      "stage": 3,
+      "outcome": "BRIEF_PREPARED",
+      "n": 2
+    },
+    {
+      "stage": 4,
+      "outcome": "QUESTIONS_OPEN",
+      "n": 2
+    },
+    {
+      "stage": 5,
+      "outcome": "AWAITING_ANALYST",
+      "n": 2
+    }
+  ],
+  "reasons_by_sector": [
+    {
+      "sector": "Automotive",
+      "outcome": "HOLD_REVIEW",
+      "reason": "DE",
+      "n": 1
+    },
+    {
+      "sector": "Automotive",
+      "outcome": "REJECT",
+      "reason": "Margin",
+      "n": 1
+    },
+    {
+      "sector": "Banking",
+      "outcome": "OUT_OF_SCOPE",
+      "reason": "Banking",
+      "n": 1
+    },
+    {
+      "sector": "IT services",
+      "outcome": "ADVANCE",
+      "reason": "Diligence",
+      "n": 2
+    },
+    {
+      "sector": "IT services",
+      "outcome": "HOLD_REVIEW",
+      "reason": "Control",
+      "n": 1
+    },
+    {
+      "sector": "IT services",
+      "outcome": "HOLD_REVIEW",
+      "reason": "DE",
+      "n": 1
+    },
+    {
+      "sector": "Paints",
+      "outcome": "REJECT",
+      "reason": "Margin",
+      "n": 1
+    },
+    {
+      "sector": "Steel",
+      "outcome": "REJECT",
+      "reason": "DE",
+      "n": 1
+    }
+  ],
+  "missing": [
+    {
+      "metric": "control",
+      "missing_slots": 6
+    },
+    {
+      "metric": "lease_l",
+      "missing_slots": 2
+    },
+    {
+      "metric": "lease_s",
+      "missing_slots": 2
+    },
+    {
+      "metric": "long",
+      "missing_slots": 2
+    },
+    {
+      "metric": "short",
+      "missing_slots": 2
+    },
+    {
+      "metric": "cfo",
+      "missing_slots": 1
+    }
+  ],
+  "wipro_trace": [
+    {
+      "rule": "Cash",
+      "status": "PASS",
+      "value": "1.2898",
+      "unit": "x",
+      "fact_id": "WIPRO.2025.cfo",
+      "raw": "169426",
+      "original_unit": "INR million",
+      "locator": "PDF 399 IFRS cash flows",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "Cash",
+      "status": "PASS",
+      "value": "1.2898",
+      "unit": "x",
+      "fact_id": "WIPRO.2025.owner",
+      "raw": "131354",
+      "original_unit": "INR million",
+      "locator": "PDF 394 IFRS income",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "Control",
+      "status": "PASS",
+      "value": "PRIVATE",
+      "unit": "class",
+      "fact_id": "WIPRO.2025.control",
+      "raw": "PRIVATE",
+      "original_unit": "category",
+      "locator": "PDF 339, three named private trading partnerships together exceed 50%",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "DE",
+      "status": "PASS",
+      "value": "0.2318",
+      "unit": "x",
+      "fact_id": "WIPRO.2025.equity",
+      "raw": "828309",
+      "original_unit": "INR million",
+      "locator": "PDF 392\u2013393 IFRS position",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "DE",
+      "status": "PASS",
+      "value": "0.2318",
+      "unit": "x",
+      "fact_id": "WIPRO.2025.lease_l",
+      "raw": "22193",
+      "original_unit": "INR million",
+      "locator": "PDF 392\u2013393 IFRS position",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "DE",
+      "status": "PASS",
+      "value": "0.2318",
+      "unit": "x",
+      "fact_id": "WIPRO.2025.lease_s",
+      "raw": "8025",
+      "original_unit": "INR million",
+      "locator": "PDF 392\u2013393 IFRS position",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "DE",
+      "status": "PASS",
+      "value": "0.2318",
+      "unit": "x",
+      "fact_id": "WIPRO.2025.long",
+      "raw": "63954",
+      "original_unit": "INR million",
+      "locator": "PDF 392\u2013393 IFRS position",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "DE",
+      "status": "PASS",
+      "value": "0.2318",
+      "unit": "x",
+      "fact_id": "WIPRO.2025.short",
+      "raw": "97863",
+      "original_unit": "INR million",
+      "locator": "PDF 392\u2013393 IFRS position",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "Margin",
+      "status": "PASS",
+      "value": "16.98",
+      "unit": "%",
+      "fact_id": "WIPRO.2025.op",
+      "raw": "151271",
+      "original_unit": "INR million",
+      "locator": "PDF 394 IFRS income",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "Margin",
+      "status": "PASS",
+      "value": "16.98",
+      "unit": "%",
+      "fact_id": "WIPRO.2025.sales",
+      "raw": "890884",
+      "original_unit": "INR million",
+      "locator": "PDF 394 IFRS income",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "ROE",
+      "status": "PASS",
+      "value": "16.65",
+      "unit": "%",
+      "fact_id": "WIPRO.2024.equity",
+      "raw": "749883",
+      "original_unit": "INR million",
+      "locator": "PDF 392\u2013393 IFRS position",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "ROE",
+      "status": "PASS",
+      "value": "16.65",
+      "unit": "%",
+      "fact_id": "WIPRO.2025.equity",
+      "raw": "828309",
+      "original_unit": "INR million",
+      "locator": "PDF 392\u2013393 IFRS position",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "ROE",
+      "status": "PASS",
+      "value": "16.65",
+      "unit": "%",
+      "fact_id": "WIPRO.2025.owner",
+      "raw": "131354",
+      "original_unit": "INR million",
+      "locator": "PDF 394 IFRS income",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "Trend",
+      "status": "PASS",
+      "value": "1.82",
+      "unit": "pp",
+      "fact_id": "WIPRO.2024.op",
+      "raw": "136099",
+      "original_unit": "INR million",
+      "locator": "PDF 394 IFRS income",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "Trend",
+      "status": "PASS",
+      "value": "1.82",
+      "unit": "pp",
+      "fact_id": "WIPRO.2024.sales",
+      "raw": "897603",
+      "original_unit": "INR million",
+      "locator": "PDF 394 IFRS income",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "Trend",
+      "status": "PASS",
+      "value": "1.82",
+      "unit": "pp",
+      "fact_id": "WIPRO.2025.op",
+      "raw": "151271",
+      "original_unit": "INR million",
+      "locator": "PDF 394 IFRS income",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    },
+    {
+      "rule": "Trend",
+      "status": "PASS",
+      "value": "1.82",
+      "unit": "pp",
+      "fact_id": "WIPRO.2025.sales",
+      "raw": "890884",
+      "original_unit": "INR million",
+      "locator": "PDF 394 IFRS income",
+      "source": "W",
+      "available": "2025-06-21",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/integrated-annual-report-2024-25-21-jun-2025.pdf"
+    }
+  ],
+  "excluded_at_cutoff": [
+    {
+      "fact_id": "INFY.2025.control",
+      "available": "",
+      "state": "unverified"
+    }
+  ],
+  "outcome_counts": [
+    {
+      "outcome": "ADVANCE",
+      "n": 2
+    },
+    {
+      "outcome": "HOLD_REVIEW",
+      "n": 3
+    },
+    {
+      "outcome": "OUT_OF_SCOPE",
+      "n": 1
+    },
+    {
+      "outcome": "REJECT",
+      "n": 3
+    }
+  ],
+  "rule_coverage": [
+    {
+      "rule": "Cash",
+      "n": 8,
+      "passed": 6,
+      "failed": 0,
+      "unresolved": 2
+    },
+    {
+      "rule": "Control",
+      "n": 8,
+      "passed": 2,
+      "failed": 0,
+      "unresolved": 6
+    },
+    {
+      "rule": "DE",
+      "n": 8,
+      "passed": 4,
+      "failed": 1,
+      "unresolved": 3
+    },
+    {
+      "rule": "Margin",
+      "n": 8,
+      "passed": 5,
+      "failed": 3,
+      "unresolved": 0
+    },
+    {
+      "rule": "ROE",
+      "n": 8,
+      "passed": 7,
+      "failed": 1,
+      "unresolved": 0
+    },
+    {
+      "rule": "Trend",
+      "n": 8,
+      "passed": 7,
+      "failed": 1,
+      "unresolved": 0
+    }
+  ],
+  "duplicated_identities": [],
+  "contradictions": [],
+  "sensitive": [
+    {
+      "scenario": "1.0+adjusted",
+      "issuer": "TCS",
+      "base": "HOLD_REVIEW",
+      "alternative": "REJECT",
+      "trend_pp": "-0.27",
+      "de_x": null
+    },
+    {
+      "scenario": "1.0+ten_bp",
+      "issuer": "HCLTECH",
+      "base": "ADVANCE",
+      "alternative": "REJECT",
+      "trend_pp": "0.08",
+      "de_x": "0.0901"
+    },
+    {
+      "scenario": "1.0+three_year",
+      "issuer": "HCLTECH",
+      "base": "ADVANCE",
+      "alternative": "HOLD_REVIEW",
+      "trend_pp": null,
+      "de_x": "0.0901"
+    },
+    {
+      "scenario": "1.0+three_year",
+      "issuer": "WIPRO",
+      "base": "ADVANCE",
+      "alternative": "REJECT",
+      "trend_pp": "-0.27",
+      "de_x": "0.2318"
+    }
+  ]
+}

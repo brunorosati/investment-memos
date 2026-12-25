@@ -66,7 +66,7 @@ Every source below was written by a competitor of one or both subject companies.
 | eesel AI, Decagon and Sierra guides | https://www.eesel.ai/blog/decagon | Vendor case-study figures (Chime 70%, Duolingo 80%) | LOW |
 | Voiceflow, Sierra alternatives | https://www.voiceflow.com/blog/sierra-ai | Acquisition detail: Fragment (Apr 2026), Opera Tech and Receptive AI (Mar 2026) | LOW |
 | Retell AI / CorePiper / Tool Directory comparisons | https://www.retellai.com/blog/sierra-vs-decagon | Segmentation read: Sierra = consumer brands + voice; Decagon = technical SaaS + chat/email. Consistent across four independent competitors | LOW |
-| Northmetric, Decagon revenue estimate | https://www.northmetric.io/estimate/decagon | roughly $63M ARR model, mid-2026, methodology partially disclosed | LOW |
+| Northmetric, Decagon revenue estimate | https://www.northmetric.io/estimate/decagon | July 12, 2026 update: $63.0M modeled ARR, $40.0M–$88.2M range; post-round sensitivity only | LOW |
 
 ## Load-bearing source
 
@@ -85,8 +85,10 @@ Not re-verified this pass (carried at their original tier): Fin NRR trajectory (
 - Gross margin: neither company. No disclosure, no credible third-party estimate. Sections 5 and 8 flag this explicitly.
 - Burn rate and net burn multiple: neither company.
 - NRR and logo retention: neither company. Fin's 146% is the only category datapoint.
-- Decagon current ARR: no company disclosure since "eight figures" in late 2024. Third-party estimates for end-2025 range from Forbes's "at least $30M crossed during 2025" to Northmetric's roughly $63M model; Sacra's July 2026 roughly $100M is a single source. This band is the primary reason final-verdict confidence is MEDIUM rather than HIGH.
+- Decagon ARR at its January financing was undisclosed. Sacra's $44M refers to the end of 2025. Northmetric's $63M and Sacra's $100M are later July measures. Confidence in the January multiple is MEDIUM.
 - Services vs. platform revenue split: neither company.
 - Decagon tender aggregate size: undisclosed. Explicitly not a $250M funding event.
 - Sierra ARR contribution from its three 2026 acquisitions: terms undisclosed for all three.
 - Total capital raised conflicts: Sierra $1.585B (Sacra) vs. $1.4B+ (Voiceflow); Decagon $481M (Sacra/Tracxn/PitchBook) vs. $536.5M (one tracker). Majority figure used, conflict flagged in Section 2.
+
+**Timing correction · 2026-12-25.** Northmetric dates its model update to July 12, 2026. Confidence HIGH on the publication date and LOW on the modeled ARR. Sacra gives the end-2025 and July reference periods separately. Confidence MEDIUM on its estimates.

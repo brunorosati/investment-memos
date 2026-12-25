@@ -1,0 +1,52 @@
+name: Research Funnel replay
+on:
+  push:
+    paths:
+      - 'research-funnel/**'
+      - '.github/workflows/research-funnel.yml'
+  pull_request:
+    paths:
+      - 'research-funnel/**'
+      - '.github/workflows/research-funnel.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: windows-2022
+    env:
+      PYTHONUTF8: "1"
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research-funnel/project
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Use the SQLite version recorded in the reference database
+        shell: pwsh
+        run: |
+          Set-Location $env:RUNNER_TEMP
+          Invoke-WebRequest https://www.sqlite.org/2026/sqlite-amalgamation-3530100.zip -OutFile sqlite.zip
+          Expand-Archive -LiteralPath sqlite.zip -DestinationPath sqlite
+          Set-Location sqlite/sqlite-amalgamation-3530100
+          # Published checksum for sqlite3.c: sqlite.org/releaselog/3_53_1.html
+          python -c "from hashlib import sha3_256; from pathlib import Path; assert sha3_256(Path('sqlite3.c').read_bytes()).hexdigest() == '414432ae5719f6cdc485f3927e12c7ad107e2b8c6b434e5df2eadb5312bfabb5'"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $gcc = 'C:/msys64/mingw64/bin/gcc.exe'
+          & $gcc -O2 -shared '-DSQLITE_API=__declspec(dllexport)' -DSQLITE_ENABLE_COLUMN_METADATA sqlite3.c -o sqlite3.dll -static-libgcc
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Copy-Item -LiteralPath sqlite3.dll -Destination (Join-Path $env:pythonLocation 'DLLs/sqlite3.dll') -Force
+      - name: Run unit tests and independent arithmetic checks
+        run: |
+          python -c "import sqlite3; assert sqlite3.sqlite_version == '3.53.1'"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -m unittest -v
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python crosscheck.py
+      - name: Rebuild all fifteen outputs in an empty directory
+        run: python ../replay.py

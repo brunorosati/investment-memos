@@ -1,6 +1,6 @@
 # Investment Memos
 
-Investment research written to a fixed 12-section standard, with every claim tagged and every number reproducible from the premises stated in the memo.
+Investment memos with sources, valuation assumptions and the figures behind each verdict.
 
 ## The Problem
 
@@ -10,11 +10,13 @@ I write these to be checkable. A reader with the memo, a calculator, and thirty 
 
 ## What's Here
 
+**[Research Funnel · one-page brief](research-funnel/Research_Brief.pdf)**. A nine-company screen built from public filings. [Browse the code](research-funnel/project/engine.py), [tests](research-funnel/project/test_funnel.py) and [reproduction instructions](research-funnel/).
+
 | Date | Memo | Type | Verdict |
 |---|---|---|---|
 | 2026-09-08 | [Sierra vs. Decagon](memos/2026-09-sierra-decagon/README.md) | Comparative, private | Do not invest, both, at current marks |
 | 2026-09-01 | [Planet Labs (NYSE: PL)](memos/2026-09-planet-labs/README.md) | Single public, with DCF | Do not invest at roughly $22 |
-| 2026-06-13 | [Brex, Inc.](memos/2026-06-brex/README.md) | Private, post-exit retrospective | Do not invest at $12.3B peak; $5.15B Capital One exit validates the skeptical read |
+| 2026-06-13 | [Brex, Inc.](memos/2026-06-brex/README.md) | Private, post-exit retrospective | Do not invest at $12.3B peak; Capital One recorded $4.521B of consideration at closing |
 
 Each folder holds the memo, a source list with confidence tiers and a register of what I could not find, and the charts as committed PNGs.
 
@@ -26,7 +28,7 @@ Sources are tiered HIGH, MEDIUM or LOW. A LOW source, meaning vendor-authored co
 
 Private marks get compared to revenue at the date the mark was set, not to today's revenue, and every mark gets tested against an external clearing price: an actual acquisition, a public comp set, or a secondary. A private valuation validated only by other private valuations is circular.
 
-The default stance is that a company is not investable until the data says otherwise. All three memos here reach a negative verdict, which reflects two public names priced for perfection in 2026 and one 2022-vintage private mark that returned 42 percent of peak at exit, rather than a house view that everything is overvalued.
+All three memos reach a negative verdict at the prices examined. Brex is a retrospective. Its closing consideration was 36.8% of the $12.3B peak valuation.
 
 ## What I'd Build Next
 
@@ -38,7 +40,7 @@ The default stance is that a company is not investable until the data says other
 ## Caveats
 
 - These are analytical exercises and not investment advice. I hold no position in any company covered.
-- Each memo is frozen at its publication date. Where material news broke after I finished, I append a dated post-scriptum rather than editing the body, so the original call stays visible. The Planet memo carries one for the Q2 FY2027 print.
+- Each memo shows its original date. Later events appear in dated postscripts, including the Planet Q2 FY2027 print. Dated corrections in Brex and Decagon identify changes to the underlying figures. The [chart script](scripts/valuation_figures.py) rebuilds the four affected figures.
 - Private-company revenue figures come from third-party estimators, mostly Sacra, and no private company here confirms them. Where an estimate carries the argument, the source file says so.
 - I verified the load-bearing claims against live sources on the date in each verification log. Long-tail claims are carried at the tier of their original source and listed as not re-verified.
 

@@ -6,8 +6,8 @@ Confidence tiers. **HIGH** = primary filing, official press release, or the cano
 
 ## HIGH
 
-- Capital One, acquisition press release (Jan 22, 2026) and completion press release (Apr 7, 2026): $5.15B aggregate consideration, roughly 50/50 cash and stock; 25,000+ customers; 150+ public companies above $2.9T combined market cap.
-- Capital One, Form 8-K (Jan 22, 2026) and Form 424B7: deal structure, roughly 10.6M common shares, roughly $2.75B cash.
+- [Capital One, January 22 announcement](https://www.capitalone.com/about/newsroom/capital-one-to-acquire-brex/): $5.15B announced transaction value. The April 7 completion release confirms the closing date.
+- [Capital One, June 2026 Form 10-Q, Note 2, Table 2.1](https://www.sec.gov/Archives/edgar/data/927628/000092762826000089/cof-20260630.htm): $2.630B cash plus $1.891B fair value of stock equals $4.521B as of April 7. HIGH confidence. The memo uses the closing figure for the valuation comparisons.
 - Capital One, 10-K / Q4 2025 earnings supplement: acquired-deposit funding cost roughly 0.5% blended vs. 4%+ unsecured wholesale; $13B deposit base accretive to NII.
 - TechCrunch (Jan 11, 2022): $300M Series D-2 co-led by Greenoaks Capital and TCV at $12.3B.
 - Bloomberg / TechCrunch (Feb 24 to 25, 2025): $500M net revenue target for 2025.

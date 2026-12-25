@@ -1,0 +1,1 @@
+# Offline core: CPython 3.12, standard library only. No pip install needed.

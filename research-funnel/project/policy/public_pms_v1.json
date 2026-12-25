@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "cutoff": "2025-12-31T23:59:59+05:30",
+  "mode": "deterministic-real-data",
+  "scope": "Retrospective FY25 teaching panel / public principles observed 2026-12-23",
+  "official_reference": [
+    "5,000+",
+    "400",
+    "120",
+    "40",
+    "15"
+  ],
+  "rules": [
+    [
+      "DE",
+      "<=",
+      "1",
+      "gross borrowings plus leases / closing owners equity",
+      "GP leverage"
+    ],
+    [
+      "ROE",
+      ">",
+      "0.15",
+      "owners profit / mean opening and closing owners equity",
+      "GP incremental returns"
+    ],
+    [
+      "Margin",
+      ">=",
+      "0.15",
+      "operating profit / operating revenue",
+      "GP improving margins"
+    ],
+    [
+      "Trend",
+      ">",
+      "0",
+      "annual change in margin (fraction)",
+      "GP improving margins, prototype one year window"
+    ],
+    [
+      "Control",
+      "=",
+      "PRIVATE",
+      "non-state majority control proxy",
+      "GP public sector preference"
+    ],
+    [
+      "Cash",
+      ">",
+      "0",
+      "cash from operations / positive owner profit, review only",
+      "prototype cash flag, PMS screening"
+    ]
+  ],
+  "reviewer": "research analyst",
+  "override": "none",
+  "missing": "REVIEW",
+  "financial": "NOT_APPLICABLE"
+}

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.sqlite binary
+*.csv text eol=lf
+results/** -text whitespace=cr-at-eol
+handoff/** binary

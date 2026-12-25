@@ -1,0 +1,61 @@
+1. site:greenportfolio.co 5000 400 120 40 management interactions investment stories
+2. site:greenportfolio.co how we invest ROE 15 debt incremental margin
+3. site:admin.greenportfolio.co pitchbook ideal stocks 17 25 2025 portfolio construction
+4. site:greenportfolio.co AIF India Infinite Fund sector manufacturing valuation
+5. site:greenportfolio.co Anuj Jain CIO risk research philosophy
+6. site:greenportfolio.co Divam Sharma CEO interviews portfolio monitoring
+7. site:greenportfolio.co Special Super 30 Ethical PMS factsheets holdings strategy
+8. site:sebi.gov.in Green Portfolio Pvt Ltd portfolio managers INP
+9. site:beyondportfolio.greenportfolio.co capital allocation thesis exit tracking
+10. site:nseindia.com integrated filing public results broadcast date equities India
+11. site:sebi.gov.in curation corporate filings NSE BSE
+12. site:support.screener.in India export excel screens query
+13. site:jsw.in JSW energy FY25 capacity mix presentation 2025
+14. site:hfcl.com FY25 order book defence presentation HFCL
+15. site:sejalglass.co.in NCLT resolution plan report 2021
+16. site:timetechnoplast.com Type IV cylinders FY25 financial results
+17. site:obscperfection.com annual report FY25 order book sector
+18. site:infosys.com FY 2025 audited consolidated financial statements lease liabilities owner equity 95818
+19. site:asianpaints.com consolidated financial results 2025 33905.62 annual report FY25 filing AGM
+20. site:tatasteel.com FY25 218542.51 exchange audited annual results
+21. site:tcs.com 2025 FY USD adjusted settlement income 7348
+22. site:hdfcbank.com HDFC Bank March 2025 financial results bank India NSE
+23. site:wipro.com FY25 consolidated IFRS operating income March 2025 equity annual results PDF
+24. site:hcltech.com consolidated INR FY25 audited 2025 operating income financial results balance sheet
+25. site:marutisuzuki.com audited consolidated March 2025 financial results pdf balance sheet
+26. site:bajajauto.com FY25 consolidated audited results 2025 liabilities profit loss pdf
+27. site:infosys.com 2025 annual return promoters government shareholding Infosys non government company
+28. site:greenportfolio.co risk governance factory visits case study exit thesis
+29. site:tatasteel.com "68,551.81" "91,169.63" consolidated 2025
+30. site:tatasteel.com "229170.78" "224254.61" May 2025 consolidated lease liabilities
+31. site:asianpaints.com annual report fy 2024-25 dispatch shareholders June 2025 stock exchange letter
+32. site:infosys.com 2024-25 dispatch annual report May 2025 NSE letter AGM
+33. site:bajajauto.com annual report 2024-25 dispatch shareholders 2025 July NSE
+34. site:wipro.com MGT 7 2025 "Indian Non-Government" annual return
+35. site:hcltech.com consolidated INR 2025 March financial results audited 117055 balance sheet profit 2024
+36. site:nseindia.com "TATASTEEL" "INFY" "ASIANPAINT" "HCLTECH" "BAJAJ-AUTO" "MARUTI" "WIPRO" ISIN NIFTY 50 2025
+37. site:tatasteel.com May 12 2025 consolidated results annual financial statements 2024-25 results debt 2025
+38. site:marutisuzuki.com dispatch annual report 2024-25 August 2025 shareholders notice stock exchanges NSE Maruti Suzuki India
+39. site:bajajauto.com "Annual Report" "July" "2025" email dispatch AGM 18th 2025 Bajaj Auto limited intimation
+40. site:tatasteel.com 118th annual report dispatched June 2025 AGM shareholders 2025 stock exchanges
+41. site:infosys.com India results FY25 non government annual return May 2025 promoter holding 2025
+42. site:sebi.gov.in "INP000006022" Green portfolio private limited
+43. "INE009A01021" "INE075A01022" "INE002A01018" "INE585B01010" "INE081A01020" "INE467B01029" NIFTY March 2025 filetype:pdf site:sbimf.com
+44. site:nsearchives.nseindia.com "INE009A01021" "INE075A01022" "INE081A01020" "INE585B01010" 2025 NIFTY
+45. site:nsearchives.nseindia.com maruti AGM August 2025 Annual report 2024-25 shareholders "Maruti Suzuki" 28th
+46. site:infosys.com June 2025 annual report 2024 25 "sent" shareholders 44th AGM June exchange
+47. site:hdfcbank.com "31st" Annual general meeting transcript 2025 August HDFC bank limited
+48. site:nseindia.com get quotes ASIANPAINT ISIN Asian Paints
+49. site:nseindia.com Tata consultancy Services TCS ISIN equity nseindia
+50. site:nseindia.com HDFCBANK equity ISIN NSE
+51. site:nseindia.com Maruti Suzuki ISIN NSE equity
+52. site:nsearchives.nseindia.com/corporate/ixbrl/ "ASIANPAINT" "2025" before:2025-12-25 ISIN filing
+53. site:nsearchives.nseindia.com/corporate/ixbrl/ "TCS" "2025" before:2025-12-25 ISIN filing
+54. site:nsearchives.nseindia.com/corporate/ixbrl/ "HDFCBANK" "2025" before:2025-12-25 ISIN filing
+55. site:nsearchives.nseindia.com/corporate/ixbrl/ "MARUTI" "2025" before:2025-12-25 ISIN filing
+56. site:nsearchives.nseindia.com/corporate/ixbrl/ "ASIANPAINT" "08-May-2025" "31-Mar-2025"
+57. site:nsearchives.nseindia.com/corporate/ixbrl/ "INFY" "17-Apr-2025" "31-Mar-2025"
+58. site:nsearchives.nseindia.com/corporate/ixbrl/ "WIPRO" "16-Apr-2025" "31-Mar-2025"
+59. site:nsearchives.nseindia.com/corporate/ixbrl/ "TATASTEEL" "12-May-2025" "31-Mar-2025"
+60. site:nsearchives.nseindia.com/corporate/ixbrl/ "BAJAJ-AUTO" "29-May-2025" "31-Mar-2025"
+61. site:nsearchives.nseindia.com/corporate/ixbrl/ "HCLTECH" "22-Apr-2025" "31-Mar-2025"

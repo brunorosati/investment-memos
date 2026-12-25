@@ -1,5 +1,7 @@
 # INVESTMENT MEMO: SIERRA vs. DECAGON
 
+> **Correction · 2026-12-25.** Section 6.1 and Chart 1 now distinguish the January financing from the July revenue estimates. The original verdict was to pass on both companies at those prices.
+
 **Analyst:** Bruno Rosati
 **Date:** 2026-09-08
 **Mode:** Comparative
@@ -16,7 +18,7 @@
 
 ## 1. Investment Thesis
 
-Sierra and Decagon are the two best-capitalized independent AI customer-experience agent companies, and the roughly 3.5x valuation gap between them ($15.8B vs. $4.5B) is not a founder-pedigree premium. It is almost entirely a revenue-scale gap. Normalized to ARR at the date each mark was set, both were priced in a band of roughly 80x to 105x, which means the market expressed the same conviction about both and the spread is internally consistent. The correct conclusion is therefore not "one is mispriced relative to the other" but "both are priced at a level that requires roughly three consecutive years of flawless execution with zero multiple compression, in a category where the largest revenue line already belongs to a bundled incumbent."
+Sierra's $15.8B mark was 3.5x Decagon's $4.5B. Using the estimates closest to each financing, Sierra was priced at about 79 to 105x ARR and Decagon at about 102x. Revenue scale can explain much of the headline gap. The Decagon denominator comes from an outside estimate, so the data cannot establish how much investors paid for founder pedigree. Both prices require sustained growth.
 
 ---
 
@@ -35,7 +37,7 @@ Sierra and Decagon are the two best-capitalized independent AI customer-experien
 | Pricing | Outcome-based, roughly $1.50 per resolved interaction; roughly $150K annual floor; $50K to $200K setup `[INFERENCE]` | Per-conversation (default) or per-resolution; roughly $50K annual platform fee before usage; Vendr median contract $386K to $433K, range $95K to $590K+ `[FACT]` |
 | M&A | Three acquisitions in 2026: Receptive AI (voice, Mar), Opera Tech (Tokyo, Mar), Fragment (Paris, YC-backed, Apr) `[FACT]` | None disclosed `[DATA UNAVAILABLE]` |
 | Geography | Offices in Tokyo, Singapore, Madrid, Paris, London, Sydney; Japan entry backed by SoftBank Vision Fund 2 `[FACT]` | San Francisco; no comparable disclosed international footprint `[FACT]` |
-| ARR disclosure | $100M Nov 2025 (company), $150M+ Feb 2026 (company), roughly $200M May 2026 (Sacra estimate; $130M at end-2025 per the same source) `[INFERENCE]` | Nothing company-disclosed since "eight figures" in late 2024. Sacra: $44M end-2025, roughly $100M annualized July 2026. Northmetric model: roughly $63M mid-2026 `[INFERENCE]` |
+| ARR disclosure | $100M Nov 2025 (company), $150M+ Feb 2026 (company), roughly $200M May 2026 (Sacra estimate; $130M at end-2025 per the same source) `[INFERENCE]` | Nothing company-disclosed since "eight figures" in late 2024. Sacra: $44M end-2025, roughly $100M annualized July 2026. Northmetric model updated July 12, 2026 (after the round): roughly $63M `[INFERENCE]` |
 
 Where figures conflict across trackers (total raised for both companies), this memo uses the majority figure and flags the conflict here rather than in the tag. Customer lists and the Fortune 50 penetration figure are vendor-published; their source tier is recorded in sources.md.
 
@@ -77,7 +79,7 @@ Sierra bet on **engineered depth**. Agent OS runs a "constellation of models": 1
 
 | | **Sierra** | **Decagon** |
 |---|---|---|
-| ARR | roughly $200M (Sacra, May 2026); company-confirmed $150M+ at Series E `[INFERENCE]` | No company disclosure since late 2024. Sacra: $35M (Oct 2025), $44M (end-2025), roughly $100M annualized (July 2026). Northmetric model: roughly $63M mid-2026, range $40M to $88M. Forbes reported roughly $10M annualized for 2024 and "at least $30M" crossed during 2025 `[INFERENCE]` |
+| ARR | roughly $200M (Sacra, May 2026); company-confirmed $150M+ at Series E `[INFERENCE]` | No company disclosure since late 2024. Sacra: $35M (Oct 2025), $44M (end-2025), roughly $100M annualized (July 2026). Northmetric model updated July 12, 2026 (after the round): roughly $63M, range $40M to $88M. Forbes reported roughly $10M annualized for 2024 and "at least $30M" crossed during 2025 `[INFERENCE]` |
 | Growth | $26M (end-2024) to $130M (end-2025) to $200M (May 2026); first $50M quarter reported entering year three `[INFERENCE]` | roughly $10M (end-2024) to roughly $44M (end-2025) to roughly $100M (July 2026, Sacra estimate); Q3 2025 revenue and ARR each up more than 3x YoY `[INFERENCE]` |
 | Gross margin | `[DATA UNAVAILABLE]` | `[DATA UNAVAILABLE]` |
 | Burn | `[DATA UNAVAILABLE]`. $1B+ cash post-Series E `[FACT]` | `[DATA UNAVAILABLE]`. roughly $481M raised, most of it recent `[INFERENCE]` |
@@ -95,17 +97,20 @@ What can be said structurally: ICONIQ's 2026 data puts pure application-layer AI
 
 The instinct is to read $15.8B vs. $4.5B as the market paying 3.5x more for Bret Taylor. The arithmetic does not support it. Marks must be compared against ARR *at the date each mark was set*, not against today's ARR.
 
-| Company | Mark | Date set | ARR at that date | Implied multiple |
-|---|---|---|---|---|
-| Sierra | $15.8B | May 2026 | $150M (company-confirmed) | **105x** `[INFERENCE]` |
-| Sierra | $15.8B | May 2026 | $200M (Sacra estimate) | **79x** `[INFERENCE]` |
-| Decagon | $4.5B | Jan 2026 | $44M (Sacra, end-2025) | **102x** `[INFERENCE]` |
-| Decagon | $4.5B | Jan 2026 | $35M (Sacra, Oct 2025) | **129x** `[INFERENCE]` |
-| Decagon | $4.5B | Jan 2026 | $63M (Northmetric, mid-2026 model) | **71x** `[INFERENCE]` |
+| Company and mark | Revenue reference period | Revenue used | Implied multiple | Confidence in denominator |
+|---|---|---:|---:|---|
+| Sierra, $15.8B in May 2026 | Company-disclosed milestone ahead of the May mark | $150M floor | at most 105x on that floor | HIGH on the disclosure, MEDIUM as a May proxy |
+| Sierra, same mark | May 2026, Sacra estimate | ~$200M | 79x | MEDIUM |
+| Decagon, $4.5B in January 2026 | End of 2025, Sacra retrospective estimate | ~$44M | 102x | MEDIUM. Closest reference period; no company ARR at the round |
+| Decagon, same mark | October 2025 estimate cited in the original memo | ~$35M | 129x | LOW. Older sensitivity; excluded from the central comparison |
+| Decagon, January mark held fixed | **After the round**, July 12, 2026, Northmetric model update | ~$63M ARR | 71.4x | LOW on modeled ARR. HIGH on the update date |
+| Decagon, January mark held fixed | **After the round**, July 2026, Sacra estimate | ~$100M annualized revenue | 45x | MEDIUM on revenue. HIGH on the period |
 
-Both sit in an 80 to 105x band on the central estimates. **The spread is correct and internally consistent.** Investors are not paying a Taylor premium; they are paying the same multiple for 4x the revenue. Answering the memo's framing question directly: the spread is not mispriced *relative to each other*. The mispricing question is absolute, not relative.
+**After the round.** [Northmetric](https://www.northmetric.io/estimate/decagon) dates its $63.0M ARR model to **July 12, 2026**. Holding the January mark constant gives 71.4x. [Sacra](https://sacra.com/c/decagon/) estimates $100M of annualized revenue in July, which gives 45x on the same mark. These are later sensitivities. Neither observation was available as a July measure in January. Northmetric models traffic and pricing; Sacra calls its July measure annualized revenue. Confidence is HIGH on the date and division, LOW on Northmetric's revenue figure and MEDIUM on Sacra's estimate.
 
-One wrinkle has opened since the marks were set. On Sacra's July 2026 estimate of roughly $100M, Decagon's implied multiple has compressed to roughly 45x while Sierra's sits near 79x on its own central estimate `[INFERENCE]`. Decagon is growing into its mark faster. That is the first genuine relative-value crack in the pair, and it rests on a single unconfirmed third-party estimate, which is why it moves a re-entry condition rather than the verdict.
+The central comparison is Sierra at 79 to 105x and Decagon at roughly 102x. The ranges overlap near 100x. The evidence supports a revenue-scale explanation, but the private denominators are too imprecise to isolate a founder premium.
+
+One wrinkle has opened since the marks were set. On Sacra's July 2026 estimate of roughly $100M, Decagon's implied multiple has compressed to roughly 45x while Sierra's sits near 79x on its own central estimate `[INFERENCE]`. The two companies lack comparable July disclosures. The Sacra figure is enough to monitor the re-entry condition, with MEDIUM confidence.
 
 Sierra's premium is defensible on two grounds a multiple does not capture: it has $1B+ of cash versus Decagon's smaller balance sheet, and it has a demonstrated international and inorganic expansion motion (three acquisitions, six international offices, SoftBank-backed Japan entry) that Decagon has not built `[FACT]`. That is optionality value, not revenue-quality value `[INFERENCE]`.
 
@@ -115,7 +120,7 @@ On June 15, 2026, Salesforce signed a definitive agreement to acquire Fin (forme
 
 **That is roughly 9x total revenue, or roughly 36x on the AI line, for the most directly comparable asset in the category, paid by the most motivated strategic buyer in the world, in June 2026** `[INFERENCE]`.
 
-The obvious objection, and it deserves a direct answer: this comparison is not growth-adjusted. Fin's total revenue was growing roughly 25 to 30% blended, with the hypergrowth concentrated in an AI line that was still a quarter of the business, while Sierra compounds at 150 to 200% on the whole company `[INFERENCE]`. A growth-adjusted comparison therefore narrows the gap, and 9x-versus-79x overstates the mispricing if read naively. It does not close the gap, for two reasons. First, a strategic acquisition price already embeds the buyer's underwriting of the growth it is purchasing; Salesforce paid 9x blended knowing exactly how fast the AI line inside it was growing, and paid roughly 36x for that line. Second, even against growth-adjusted private comps, the pair's 71 to 105x band sits far above Cresta at roughly 31x and PolyAI at roughly 28x, both of which also grow fast off small bases `[INFERENCE]`. The clearing-price evidence survives the adjustment; only the headline ratio softens.
+The obvious objection, and it deserves a direct answer: this comparison is not growth-adjusted. Fin's total revenue was growing roughly 25 to 30% blended, with the hypergrowth concentrated in an AI line that was still a quarter of the business, while Sierra compounds at 150 to 200% on the whole company `[INFERENCE]`. A growth-adjusted comparison therefore narrows the gap, and 9x-versus-79x overstates the mispricing if read naively. It does not close the gap, for two reasons. First, a strategic acquisition price already embeds the buyer's underwriting of the growth it is purchasing; Salesforce paid 9x blended knowing exactly how fast the AI line inside it was growing, and paid roughly 36x for that line. Second, even against growth-adjusted private comps, the central 79 to 105x comparisons sits far above Cresta at roughly 31x and PolyAI at roughly 28x, both of which also grow fast off small bases `[INFERENCE]`. The clearing-price evidence survives the adjustment; only the headline ratio softens.
 
 Public CCaaS comps compress the picture further: Five9 and NICE traded at roughly 1.8x to 2.5x revenue in 2025, down from 3.4x to 4.4x at end-2024 `[FACT]`.
 
@@ -162,7 +167,7 @@ Both companies cross their public-market justification line within roughly a yea
 | Company | Latest mark | Est. revenue | Implied multiple |
 |---|---|---|---|
 | Sierra | $15.8B (May 2026) | roughly $200M | roughly 79x `[INFERENCE]` |
-| Decagon | $4.5B (Jan 2026) | roughly $44M at mark; roughly $100M Jul 2026 est. | roughly 102x at mark; roughly 45x current `[INFERENCE]` |
+| Decagon | $4.5B (Jan 2026) | roughly $44M at mark; roughly $100M Jul 2026 est. | roughly 102x at mark; roughly 45x on the July estimate `[INFERENCE]` |
 | Fin / Intercom | $3.6B acquisition (Jun 2026, signed) | roughly $400M | roughly 9x `[INFERENCE]` |
 | Cresta | $1.6B (2024 round) | roughly $52M est. | roughly 31x `[INFERENCE]` |
 | PolyAI | $450 to 500M (May 2024 mark); $86M Series D Dec 2025, terms undisclosed | roughly $16M (2024) | roughly 28x `[INFERENCE]` |
@@ -250,10 +255,10 @@ The pricing-model difference between the two companies (per-resolution vs. per-c
 
 Reasoning, in order:
 
-1. **The relative question is settled and it is not the interesting one.** At 79 to 105x for Sierra and 71 to 102x for Decagon at their marks, the market applied the same multiple to both. The spread is a revenue spread. There is no relative-value trade at the marks, and the one emerging crack (Decagon compressing toward roughly 45x on Sacra's July estimate) rests on a single unconfirmed source.
+1. **The January mark implies about 102x on Sacra's end-2025 estimate.** Sierra's 79 to 105x band overlaps that result. The 71.4x and 45x Decagon sensitivities use July estimates and cannot price the January round.
 2. **The absolute question fails on external validation.** The only real clearing price observed in this category in 2026 is Salesforce agreeing to pay roughly 9x revenue for Fin. Public comps sit at 1.8 to 2.5x. Growth-adjusting the comparison (Section 6.2) narrows but does not close a 9 to 40x premium over the best available evidence of what a buyer will actually pay.
 3. **The disclosure gap is disqualifying at these prices.** Gross margin, burn, NRR and logo retention are unavailable for both. At 10x revenue that is tolerable. At 80x it means underwriting on faith.
-4. **Decagon's denominator is estimate-only.** The company has disclosed nothing since "eight figures" in late 2024. Third-party estimates for the same period range from Forbes's "at least $30M crossed during 2025" through Sacra's $44M end-2025 to Northmetric's roughly $63M model, and Sacra's July 2026 figure of roughly $100M is a single source. A band that wide in the denominator is why this verdict's confidence is MEDIUM rather than HIGH, alongside the absence of margin and retention data for both names and a first large renewal cohort that has not yet reported.
+4. **Decagon's denominator is estimate-only.** Sacra's $44M refers to year-end 2025. Northmetric's $63M and Sacra's $100M refer to July 2026. Uncertainty about the denominator, margin and retention keeps confidence in the comparative verdict at MEDIUM.
 
 **If a single position were mandated: Sierra.** Not for Bret Taylor, and not for the valuation. For three structural reasons: per-resolution pricing whose billing base grows as the product improves (Section 12); channel breadth with owned voice technology in a category where voice is 40 to 60% of contact volume; and $1B+ of cash, which in a bundling war is the ability to outlast rather than the need to sell.
 
@@ -269,7 +274,7 @@ Reasoning, in order:
 
 ## 12. Non-Obvious Insights
 
-**1. The valuation spread has no founder premium in it.** The consensus read is that Taylor's pedigree explains $15.8B vs. $4.5B. Normalized to ARR at each pricing date, both marks land in an 80 to 105x band. If anything, Decagon's Series D was priced marginally *richer* on the central ARR estimate. The pedigree premium exists in cost of capital and sales-cycle length, not in the multiple. Anyone building a "Taylor premium" thesis is arguing against the arithmetic `[INFERENCE]`.
+**1. Revenue scale can explain much of the valuation spread.** Decagon at roughly 102x overlaps Sierra's 79 to 105x range. The estimates are too wide to distinguish a small founder premium from measurement error `[INFERENCE]`.
 
 **2. Per-conversation pricing sells against the buyer's own objective; per-resolution does not.** Decagon's default model charges per incoming conversation, including ones the AI fails to resolve. But the buyer's entire ROI case, and every case study on Decagon's own site, is reducing contact volume. As the customer's self-service, product quality and proactive comms improve, the billable base shrinks. Sierra's per-resolution model has the opposite property: as the agent improves, resolutions rise and revenue rises. This is the most consequential difference between the two businesses and it is not discussed in any coverage I found. It is also why Fin's NRR jumped from 112% to 146% *after* moving to outcome pricing. Decagon offers a per-resolution option, so this is fixable, but a pricing migration across 100+ enterprise contracts is a multi-year exercise that resets every negotiation `[INFERENCE]`.
 
@@ -281,9 +286,9 @@ Reasoning, in order:
 
 ## Appendix: Charts
 
-![Chart 1: same multiple, different scale](chart-1-multiple-vs-arr.png)
+![Revenue multiples near the round and after the round](chart-1-multiple-vs-arr.png)
 
-**Chart 1: "Same multiple, different scale."** Log-log scatter of ARR against valuation for Sierra (both ARR readings), Decagon (at-mark, with the estimate band, plus the July 2026 Sacra point), Fin/Salesforce, Cresta, PolyAI, and a shaded band for public CCaaS comps at 1.8 to 2.5x, overlaid with iso-multiple lines at 9x, 30x and 100x. What it shows: Sierra and Decagon sit on essentially the same iso-multiple line at their marks while Fin sits an order of magnitude below it. One chart carries both the no-Taylor-premium argument and the absolute-overvaluation argument.
+**Chart 1.** The upper panel compares the two marks with revenue estimates near each round. The lower panel holds Decagon's January mark fixed and uses the two July estimates.
 
 ![Chart 2: time to justification](chart-2-time-to-justification.png)
 

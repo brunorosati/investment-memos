@@ -2,7 +2,7 @@
 
 Independent, AI-assisted work sample for a Product & Strategy internship. Public issuer filings and publicly described investment principles only. No proprietary access, investment recommendation or claim of analyst adoption.
 
-**[Read the one-page research brief](Research_Brief.pdf)** · **[Download the full runnable project](Research_Funnel.zip)**
+**[Read the one-page research brief](Research_Brief.pdf)** · [Screening rules](project/engine.py) · [Tests](project/test_funnel.py) · [Download the complete ZIP](Research_Funnel.zip)
 
 ## One filing, two margin trends
 
@@ -20,9 +20,9 @@ The sample uses FY25 annual statements with FY24 comparatives. Issuer evidence c
 
 ## Reproduce
 
-Download and extract the ZIP. Open `Research_Funnel/results/7ef3a0071254409c/Research_Funnel.html` in a browser. No server or internet needed. The archive also contains the Excel workbook, SQLite database, source register, tests, and documentation.
+Browse [the project](project/) on GitHub, or download and extract the ZIP. In the ZIP, open `Research_Funnel/results/7ef3a0071254409c/Research_Funnel.html` in a browser. No server or internet needed. The archive also contains the Excel workbook, SQLite database, source register, tests, and documentation.
 
-From the extracted `Research_Funnel` folder with Python 3.12:
+With Python 3.12, run these commands from `research-funnel/project` in a clone, or from `Research_Funnel` in the extracted ZIP:
 
 ```bash
 python run.py
@@ -30,6 +30,8 @@ python run.py --inspect TCS
 python -m unittest -v
 python crosscheck.py
 ```
+
+In a clone, run `python ../replay.py` from the same folder for a clean rebuild. The [CI workflow](../.github/workflows/research-funnel.yml) uses the reference SQLite version (3.53.1) for the binary database comparison.
 
 Reference run: `7ef3a0071254409c`. Independent arithmetic checks and a clean replay matched the fifteen output files. The prototype uses curated public data and deterministic calculations. No LLM benchmarking, auto-ingestion or production system is implied.
 

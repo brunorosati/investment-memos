@@ -1,0 +1,49 @@
+﻿issuer,rule,status,value,unit,exact,threshold,formula,policy_source
+WIPRO,DE,PASS,0.2318,x,192035/828309,<= 1,gross borrowings plus leases / closing owners equity,GP leverage
+WIPRO,ROE,PASS,16.65,%,65677/394548,> 0.15,owners profit / mean opening and closing owners equity,GP incremental returns
+WIPRO,Margin,PASS,16.98,%,151271/890884,>= 0.15,operating profit / operating revenue,GP improving margins
+WIPRO,Trend,PASS,1.82,pp,14532881897/799660151052,> 0,annual change in margin (fraction),"GP improving margins, prototype one year window"
+WIPRO,Control,PASS,PRIVATE,class,PRIVATE,'= PRIVATE,non-state majority control proxy,GP public sector preference
+WIPRO,Cash,PASS,1.2898,x,84713/65677,> 0,"cash from operations / positive owner profit, review only","prototype cash flag, PMS screening"
+HCLTECH,DE,PASS,0.0901,x,6276/69655,<= 1,gross borrowings plus leases / closing owners equity,GP leverage
+HCLTECH,ROE,PASS,25.22,%,17390/68959,> 0.15,owners profit / mean opening and closing owners equity,GP incremental returns
+HCLTECH,Margin,PASS,18.30,%,4284/23411,>= 0.15,operating profit / operating revenue,GP improving margins
+HCLTECH,Trend,PASS,0.08,pp,2062017/2573173243,> 0,annual change in margin (fraction),"GP improving margins, prototype one year window"
+HCLTECH,Control,PASS,PRIVATE,class,PRIVATE,'= PRIVATE,non-state majority control proxy,GP public sector preference
+HCLTECH,Cash,PASS,1.2801,x,22261/17390,> 0,"cash from operations / positive owner profit, review only","prototype cash flag, PMS screening"
+INFY,DE,PASS,0.0859,x,8227/95818,<= 1,gross borrowings plus leases / closing owners equity,GP leverage
+INFY,ROE,PASS,29.05,%,26713/91967,> 0.15,owners profit / mean opening and closing owners equity,GP incremental returns
+INFY,Margin,PASS,21.12,%,17212/81495,>= 0.15,operating profit / operating revenue,GP improving margins
+INFY,Trend,PASS,0.46,pp,2309851/500933466,> 0,annual change in margin (fraction),"GP improving margins, prototype one year window"
+INFY,Control,REVIEW,,class,,'= PRIVATE,non-state majority control proxy,GP public sector preference
+INFY,Cash,PASS,1.3771,x,36786/26713,> 0,"cash from operations / positive owner profit, review only","prototype cash flag, PMS screening"
+TCS,DE,REVIEW,,x,,<= 1,gross borrowings plus leases / closing owners equity,GP leverage
+TCS,ROE,PASS,51.15,%,11478/22441,> 0.15,owners profit / mean opening and closing owners equity,GP incremental returns
+TCS,Margin,PASS,24.35,%,7348/30179,>= 0.15,operating profit / operating revenue,GP improving margins
+TCS,Trend,PASS,0.13,pp,1129143/877605320,> 0,annual change in margin (fraction),"GP improving margins, prototype one year window"
+TCS,Control,REVIEW,,class,,'= PRIVATE,non-state majority control proxy,GP public sector preference
+TCS,Cash,REVIEW,,x,,> 0,"cash from operations / positive owner profit, review only","prototype cash flag, PMS screening"
+ASIANPAINT,DE,PASS,0.1181,x,229029/1939981,<= 1,gross borrowings plus leases / closing owners equity,GP leverage
+ASIANPAINT,ROE,PASS,19.24,%,244482/1270937,> 0.15,owners profit / mean opening and closing owners equity,GP incremental returns
+ASIANPAINT,Margin,FAIL,14.69,%,71141/484366,>= 0.15,operating profit / operating revenue,GP improving margins
+ASIANPAINT,Trend,FAIL,-4.28,pp,'-73561163775/1719244039118,> 0,annual change in margin (fraction),"GP improving margins, prototype one year window"
+ASIANPAINT,Control,REVIEW,,class,,'= PRIVATE,non-state majority control proxy,GP public sector preference
+ASIANPAINT,Cash,PASS,1.2063,x,76/63,> 0,"cash from operations / positive owner profit, review only","prototype cash flag, PMS screening"
+TATASTEEL,DE,FAIL,1.0398,x,9480105/9116963,<= 1,gross borrowings plus leases / closing owners equity,GP leverage
+TATASTEEL,ROE,FAIL,3.73,%,684102/18320539,> 0.15,owners profit / mean opening and closing owners equity,GP incremental returns
+TATASTEEL,Margin,FAIL,6.81,%,1487712/21854251,>= 0.15,operating profit / operating revenue,GP improving margins
+TATASTEEL,Trend,PASS,1.39,pp,3471429356831/250417787399289,> 0,annual change in margin (fraction),"GP improving margins, prototype one year window"
+TATASTEEL,Control,REVIEW,,class,,'= PRIVATE,non-state majority control proxy,GP public sector preference
+TATASTEEL,Cash,PASS,6.8738,x,783727/114017,> 0,"cash from operations / positive owner profit, review only","prototype cash flag, PMS screening"
+MARUTI,DE,REVIEW,,x,,<= 1,gross borrowings plus leases / closing owners equity,GP leverage
+MARUTI,ROE,PASS,15.95,%,96668/606253,> 0.15,owners profit / mean opening and closing owners equity,GP incremental returns
+MARUTI,Margin,FAIL,9.51,%,145481/1529130,>= 0.15,operating profit / operating revenue,GP improving margins
+MARUTI,Trend,PASS,0.16,pp,863382823/542299073415,> 0,annual change in margin (fraction),"GP improving margins, prototype one year window"
+MARUTI,Control,REVIEW,,class,,'= PRIVATE,non-state majority control proxy,GP public sector preference
+MARUTI,Cash,PASS,1.1128,x,80681/72501,> 0,"cash from operations / positive owner profit, review only","prototype cash flag, PMS screening"
+BAJAJ-AUTO,DE,REVIEW,,x,,<= 1,gross borrowings plus leases / closing owners equity,GP leverage
+BAJAJ-AUTO,ROE,PASS,22.84,%,209278/916445,> 0.15,owners profit / mean opening and closing owners equity,GP incremental returns
+BAJAJ-AUTO,Margin,PASS,19.71,%,201070/1019891,>= 0.15,operating profit / operating revenue,GP improving margins
+BAJAJ-AUTO,Trend,PASS,1.00,pp,15276227007/1525431590771,> 0,annual change in margin (fraction),"GP improving margins, prototype one year window"
+BAJAJ-AUTO,Control,REVIEW,,class,,'= PRIVATE,non-state majority control proxy,GP public sector preference
+BAJAJ-AUTO,Cash,REVIEW,-0.1919,x,'-140557/732473,> 0,"cash from operations / positive owner profit, review only","prototype cash flag, PMS screening"

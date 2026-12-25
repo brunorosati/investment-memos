@@ -1,0 +1,10 @@
+﻿id,name,isin,sector,identity,statement,unit,method,next_action
+WIPRO,Wipro,INE075A01022,IT services,N_WIPRO,W,INR million,direct,Reconcile lower sales and stronger operating income with cash collections.
+HCLTECH,HCLTech,INE860A01027,IT services,N_HCLTECH,H,INR crore,expenses,Test whether the small margin improvement survives a ten-basis-point hurdle.
+INFY,Infosys,INE009A01021,IT services,N_INFY,I,INR crore,direct,Verify dated ownership and separate tax timing from cash conversion.
+TCS,Tata Consultancy Services,INE467B01029,IT services,N_TCS,T,USD million,direct,Rebuild FY24 without the settlement and source debt and leases in matching units.
+ASIANPAINT,Asian Paints,INE021A01026,Paints,N_ASIANPAINT,A,INR crore,before_da,Bridge operating costs and depreciation before reviewing exceptional charges.
+TATASTEEL,Tata Steel,INE081A01020,Steel,N_TATASTEEL,S,INR crore,expenses,Reconcile leases in the borrowing subtotal and retain the margin failure.
+MARUTI,Maruti Suzuki,INE585B01010,Automotive,N_MARUTI,M,INR million,expenses,Check financing notes before interpreting dashes. Reconcile operating costs.
+BAJAJ-AUTO,Bajaj Auto,INE917I01010,Automotive,N_BAJAJ-AUTO,B,INR crore,expenses,Separate captive lending from manufacturing cash flows and resolve lease scope.
+HDFCBANK,HDFC Bank,INE040A01034,Banking,N_HDFCBANK,K,NA,bank,"Route to a bank analyst for capital, funding and credit quality review."

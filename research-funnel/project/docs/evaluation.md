@@ -1,0 +1,15 @@
+# Verification and a proposed AI evaluation
+
+The released executable is deterministic. No model ran against filings, no second human annotated cases and no performance estimate exists. The optional helper in evaluation.py tests exact copied-field support, abstention, event caps, incomplete grids and error metrics in memory. It cannot establish semantic entailment. It has no live provider or credential path.
+
+## What can be measured now
+
+The 32 boundary fixtures start from an intentionally simple synthetic balance sheet. Each changes one field with an explicit expected rule state and outcome. They are isolated from the real panel. tests/expected.json is a regression snapshot of observed results. It is not an independent ground truth. Independent arithmetic checks use separate source transcription and formulas. Run python -m unittest -v for the full list of 76 tests. The tests measure program behavior. A sterile classification such as always reject has no measured investment accuracy here.
+
+## Before a model trial
+
+Freeze a new source-permitted set, one document family per issuer and only pre-cutoff pages. Exclude the design examples from any holdout. Give two analysts the original tables without engine verdicts. Label entity, annual period, amount, unit, scope, document, location, support or contradiction and whether abstention is necessary. Log disagreements before adjudication. Publish no human agreement measure without both blinded readings. For a single class with expected agreement one, kappa is undefined.
+
+Compare the existing template and direct transcription against one explicitly authorized model. Lock the prompt and parameters, check the provider's current price, constrain input, output and retries, and agree a spend ceiling. Run a three-document canary. Stop for unauthorized data, citation mismatch, unbounded cost or a critical false pass. No automatic retries for permissions. Cap transient retries, honor retry delays and record each event separately. An invalid format may get one recorded repair. Treat unknown charges as unknown. Do not put labels or issuer decisions in prompts. Never allow a model to override a rule.
+
+For each configuration report eligible, attempted, first-pass valid, repaired, failed, refused, abstained and missing counts. Check each citation against the same document and original units. Require exact reproduction at stated precision. Any conversion tolerance must be predefined and must never cross a screen boundary. Report supported and unsupported claims per adjudicated claim, appropriate abstentions per insufficient case, a three-class matrix, false advances per true non-advance, false rejections per true advance, missed reviews per true review and undefined rates where denominators vanish. Withhold stability for incomplete repeats. Compare only matched cases and report overlap. Report per-attempt latency including retries, metered tokens and cost by completed review. Do not rank models on small or simulated samples.

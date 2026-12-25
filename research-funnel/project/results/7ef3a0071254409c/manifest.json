@@ -1,0 +1,48 @@
+{
+  "run": {
+    "mode": "deterministic-real-data",
+    "cutoff": "2025-12-31T23:59:59+05:30",
+    "policy": "1.0",
+    "schema": "1",
+    "model": null,
+    "prompt": null,
+    "code": {
+      "approved.json": "bbc355e5266700e17205bf8064004e72af3f47a464d833d9e2961308b9a911bb",
+      "engine.py": "5d701296bf2faf91dccea23adf6992af815775bd1746f4264807e1da66b87957",
+      "evaluation.py": "f153eec1ec9cc669a6e7269d4e383e35f9d263d59481870fffba7bd4ab402f4f",
+      "run.py": "c5a5863e1d75a4182a5e3051baed52aa01c08cba6aa354bcd7bcfd13cff24275",
+      "notes.py": "072b4360ead647f87f53db00114222fbe2f22f2198e0686c045befefa9d1d012",
+      "report.py": "09e9a916aa34fc87ed0f607c5eceda90ad1f19c199308c5c5c7aea03b7d44d0d",
+      "queries.sql": "92662d29677cabf4d4120643086c77d0dedd90f2154a02f6f17612f3e8f60757"
+    },
+    "data": {
+      "data/issuers.csv": "79eea3a465aff438750155d1d8e2c84d8709c0db7109d3346d0333586068a2c5",
+      "data/facts.csv": "92fcb36c9f452584254259ab964e8a40352929b8ea15d0cdfebbd117e4669fd5",
+      "data/source_register.csv": "100fba73680f4758db9b0498a974389d52a40309835d3db3f5876ed26cd6ced3",
+      "policy/public_pms_v1.json": "c27625c42f25e32820d0ea26374b8ea65c8a7207540db9ceee1b6d8c1b36576e"
+    }
+  },
+  "id": "7ef3a0071254409c",
+  "created_utc": "2026-12-23T07:22:51.862377+00:00",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "elapsed_us": 30443,
+  "result": "complete",
+  "outputs": {
+    "decisions.csv": "983d9337b5900a27bbfdb2294c8d11d6e12a2cb72d1dfd8dc6981fbd79037898",
+    "documents.csv": "de224fbb0e05df1b3ae8ee05dcc6826ce5679edb17d3f4a01d71cf91d383c9a9",
+    "evaluation_runs.csv": "3e3ac3b5364ce7e4352f562385d14676d3890f91b3e806d7d8ef619ff7cdbb6b",
+    "evidence.csv": "ef731a0a512a084e8fc0665563c3d2b1de901df5d5cb2e77f1d40cf59a399278",
+    "evidence_claims.csv": "be8b697b1c53f9813663f32d2649c4c23d4a008f7bb43ed8dc1ae5ecbe68b0c9",
+    "facts.csv": "04b7a24995de09ef2483d7724912c25ec00300c06aa34b9fe652f4646b7d7c04",
+    "gaps.csv": "72ea9ef1ec9bf22d521e026e44f6bc93abfe3443933fa2d0af1e064292f6dba9",
+    "issuers.csv": "9cb5cd9d673de84058d32801ddcf12f42b3911aa37f2f030365de9ebc5e85dc4",
+    "reconciliation.json": "3146ca011f0f56797763fab8b9d30b4685790ecb7b63e2362c1c4cd4bf694c28",
+    "research.sqlite": "3117604b21e31c0e33891c120840866d8a4cc38c93fd3183a29166449c8235a6",
+    "Research_Funnel.html": "757258d533cd3049f9432d29bee0f589b435b8289b772ceafc181ce8e7af8813",
+    "review_queue.csv": "b0aa25aca78d4005f5c6e1a07f4275010248f12ea449913ea3a9680c00bd470f",
+    "rule_results.csv": "fe8328976091a1647fe694988b29e63338ede7b2e9cb001c3a019ffe12b6c093",
+    "sensitivity.csv": "b4fd0a6b0e55008f5e845c4aa5b731b63c14f5a461af1bb3186751a34fbaa869",
+    "stage_events.csv": "c316fe97deea27070a65f83ebca3e691d28c1002b1ce1284fc3b3ee958e2a8cf"
+  }
+}

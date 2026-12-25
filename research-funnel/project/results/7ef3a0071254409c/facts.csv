@@ -1,0 +1,149 @@
+﻿fact_id,issuer,fy,metric,raw,unit,scope,source,locator,label,state,amount
+WIPRO.2025.sales,WIPRO,2025,sales,890884,INR million,consolidated,W,PDF 394 IFRS income,Revenues,reported,890884
+WIPRO.2024.sales,WIPRO,2024,sales,897603,INR million,consolidated,W,PDF 394 IFRS income,Revenues,reported,897603
+WIPRO.2025.op,WIPRO,2025,op,151271,INR million,consolidated,W,PDF 394 IFRS income,Results from operating activities,reported,151271
+WIPRO.2024.op,WIPRO,2024,op,136099,INR million,consolidated,W,PDF 394 IFRS income,Results from operating activities,reported,136099
+WIPRO.2025.owner,WIPRO,2025,owner,131354,INR million,consolidated,W,PDF 394 IFRS income,Profit attributable to owners,reported,131354
+WIPRO.2024.owner,WIPRO,2024,owner,110452,INR million,consolidated,W,PDF 394 IFRS income,Profit attributable to owners,reported,110452
+WIPRO.2025.equity,WIPRO,2025,equity,828309,INR million,consolidated,W,PDF 392–393 IFRS position,Equity attributable to owners,reported,828309
+WIPRO.2024.equity,WIPRO,2024,equity,749883,INR million,consolidated,W,PDF 392–393 IFRS position,Equity attributable to owners,reported,749883
+WIPRO.2025.short,WIPRO,2025,short,97863,INR million,consolidated,W,PDF 392–393 IFRS position,"Loans, borrowings and bank overdrafts",reported,97863
+WIPRO.2024.short,WIPRO,2024,short,79166,INR million,consolidated,W,PDF 392–393 IFRS position,"Loans, borrowings and bank overdrafts",reported,79166
+WIPRO.2025.long,WIPRO,2025,long,63954,INR million,consolidated,W,PDF 392–393 IFRS position,Non-current borrowings,reported,63954
+WIPRO.2024.long,WIPRO,2024,long,62300,INR million,consolidated,W,PDF 392–393 IFRS position,Non-current borrowings,reported,62300
+WIPRO.2025.lease_s,WIPRO,2025,lease_s,8025,INR million,consolidated,W,PDF 392–393 IFRS position,Current lease liabilities,reported,8025
+WIPRO.2024.lease_s,WIPRO,2024,lease_s,9221,INR million,consolidated,W,PDF 392–393 IFRS position,Current lease liabilities,reported,9221
+WIPRO.2025.lease_l,WIPRO,2025,lease_l,22193,INR million,consolidated,W,PDF 392–393 IFRS position,Non-current lease liabilities,reported,22193
+WIPRO.2024.lease_l,WIPRO,2024,lease_l,13962,INR million,consolidated,W,PDF 392–393 IFRS position,Non-current lease liabilities,reported,13962
+WIPRO.2025.cfo,WIPRO,2025,cfo,169426,INR million,consolidated,W,PDF 399 IFRS cash flows,Net operating cash flow,reported,169426
+WIPRO.2024.cfo,WIPRO,2024,cfo,176216,INR million,consolidated,W,PDF 399 IFRS cash flows,Net operating cash flow,reported,176216
+WIPRO.2023.sales,WIPRO,2023,sales,904876,INR million,consolidated,W,PDF 394 IFRS income,Revenues,reported,904876
+WIPRO.2023.op,WIPRO,2023,op,139606,INR million,consolidated,W,PDF 394 IFRS income,Results from operating activities,reported,139606
+WIPRO.2025.control,WIPRO,2025,control,PRIVATE,category,issuer,W,"PDF 339, three named private trading partnerships together exceed 50%",Control proxy,derived,
+HCLTECH.2025.sales,HCLTECH,2025,sales,117055,INR crore,consolidated,H,pp.329–330 P&L,Revenue from operations,reported,117055
+HCLTECH.2024.sales,HCLTECH,2024,sales,109913,INR crore,consolidated,H,pp.329–330 P&L,Revenue from operations,reported,109913
+HCLTECH.2025.expense,HCLTECH,2025,expense,96279,INR crore,consolidated,H,pp.329–330 P&L,Total expenses,reported,96279
+HCLTECH.2024.expense,HCLTECH,2024,expense,90441,INR crore,consolidated,H,pp.329–330 P&L,Total expenses,reported,90441
+HCLTECH.2025.finance,HCLTECH,2025,finance,644,INR crore,consolidated,H,pp.329–330 P&L,Finance costs,reported,644
+HCLTECH.2024.finance,HCLTECH,2024,finance,553,INR crore,consolidated,H,pp.329–330 P&L,Finance costs,reported,553
+HCLTECH.2025.owner,HCLTECH,2025,owner,17390,INR crore,consolidated,H,pp.329–330 P&L,Profit attributable to owners,reported,17390
+HCLTECH.2024.owner,HCLTECH,2024,owner,15702,INR crore,consolidated,H,pp.329–330 P&L,Profit attributable to owners,reported,15702
+HCLTECH.2025.equity,HCLTECH,2025,equity,69655,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Equity attributable to owners,reported,69655
+HCLTECH.2024.equity,HCLTECH,2024,equity,68263,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Equity attributable to owners,reported,68263
+HCLTECH.2025.short,HCLTECH,2025,short,2221,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Current borrowings,reported,2221
+HCLTECH.2024.short,HCLTECH,2024,short,104,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Current borrowings,reported,104
+HCLTECH.2025.long,HCLTECH,2025,long,70,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Non-current borrowings,reported,70
+HCLTECH.2024.long,HCLTECH,2024,long,2223,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Non-current borrowings,reported,2223
+HCLTECH.2025.lease_s,HCLTECH,2025,lease_s,1347,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Current lease liabilities,reported,1347
+HCLTECH.2024.lease_s,HCLTECH,2024,lease_s,1090,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Current lease liabilities,reported,1090
+HCLTECH.2025.lease_l,HCLTECH,2025,lease_l,2638,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Non-current lease liabilities,reported,2638
+HCLTECH.2024.lease_l,HCLTECH,2024,lease_l,2339,INR crore,consolidated,H,pp.327–328 consolidated balance sheet,Non-current lease liabilities,reported,2339
+HCLTECH.2025.cfo,HCLTECH,2025,cfo,22261,INR crore,consolidated,H,"MD&A cash flows, net operating cash",Net operating cash flow,reported,22261
+HCLTECH.2024.cfo,HCLTECH,2024,cfo,22448,INR crore,consolidated,H,"MD&A cash flows, net operating cash",Net operating cash flow,reported,22448
+HCLTECH.2025.control,HCLTECH,2025,control,PRIVATE,category,issuer,H,"AGM notice, June 30 beneficial interests, Vama Sundari Investments 44.167% and HCL Holdings 16.46%",Control proxy,derived,
+INFY.2025.sales,INFY,2025,sales,162990,INR crore,consolidated,I,"PDF 3 comprehensive income, annual columns",Revenues,reported,162990
+INFY.2024.sales,INFY,2024,sales,153670,INR crore,consolidated,I,"PDF 3 comprehensive income, annual columns",Revenues,reported,153670
+INFY.2025.op,INFY,2025,op,34424,INR crore,consolidated,I,"PDF 3 comprehensive income, annual columns",Operating profit,reported,34424
+INFY.2024.op,INFY,2024,op,31747,INR crore,consolidated,I,"PDF 3 comprehensive income, annual columns",Operating profit,reported,31747
+INFY.2025.owner,INFY,2025,owner,26713,INR crore,consolidated,I,"PDF 3 comprehensive income, annual columns",Profit attributable to owners,reported,26713
+INFY.2024.owner,INFY,2024,owner,26233,INR crore,consolidated,I,"PDF 3 comprehensive income, annual columns",Profit attributable to owners,reported,26233
+INFY.2025.equity,INFY,2025,equity,95818,INR crore,consolidated,I,PDF 2 balance sheet,Equity attributable to owners,reported,95818
+INFY.2024.equity,INFY,2024,equity,88116,INR crore,consolidated,I,PDF 2 balance sheet,Equity attributable to owners,reported,88116
+INFY.2025.short,INFY,2025,short,0,INR crore,consolidated,IA,"PDF 307 group liquidity, no outstanding borrowings, derived zero",Current borrowings,derived,0
+INFY.2025.long,INFY,2025,long,0,INR crore,consolidated,IA,"PDF 307 group liquidity, no outstanding borrowings, derived zero",Non-current borrowings,derived,0
+INFY.2025.lease_s,INFY,2025,lease_s,2455,INR crore,consolidated,I,PDF 2 balance sheet,Current lease liabilities,reported,2455
+INFY.2024.lease_s,INFY,2024,lease_s,1959,INR crore,consolidated,I,PDF 2 balance sheet,Current lease liabilities,reported,1959
+INFY.2025.lease_l,INFY,2025,lease_l,5772,INR crore,consolidated,I,PDF 2 balance sheet,Non-current lease liabilities,reported,5772
+INFY.2024.lease_l,INFY,2024,lease_l,6400,INR crore,consolidated,I,PDF 2 balance sheet,Non-current lease liabilities,reported,6400
+INFY.2025.cfo,INFY,2025,cfo,36786,INR crore,consolidated,I,PDF 6 operating cash flows,Net operating cash flow,reported,36786
+INFY.2024.cfo,INFY,2024,cfo,26066,INR crore,consolidated,I,PDF 6 operating cash flows,Net operating cash flow,reported,26066
+INFY.2025.taxpaid,INFY,2025,taxpaid,5602,INR crore,consolidated,I,PDF 6 operating cash flows,Income taxes paid (outflow magnitude),reported,5602
+INFY.2024.taxpaid,INFY,2024,taxpaid,9231,INR crore,consolidated,I,PDF 6 operating cash flows,Income taxes paid (outflow magnitude),reported,9231
+INFY.2025.control,INFY,2025,control,UNKNOWN,category,issuer,IO,"Annual return I and VI(a), filing date unresolved",Control proxy,unverified,
+TCS.2025.sales,TCS,2025,sales,30179,USD million,consolidated,T,"Annual IFRS income statement, reported USD columns",Revenue,reported,30179
+TCS.2024.sales,TCS,2024,sales,29080,USD million,consolidated,T,"Annual IFRS income statement, reported USD columns",Revenue,reported,29080
+TCS.2025.op,TCS,2025,op,7348,USD million,consolidated,T,"Annual IFRS income statement, reported USD columns",Operating income,reported,7348
+TCS.2024.op,TCS,2024,op,7043,USD million,consolidated,T,"Annual IFRS income statement, reported USD columns",Operating income,reported,7043
+TCS.2024.adj,TCS,2024,adj,7158,USD million,consolidated,T,"Annual IFRS operating income FY24 Ex Adj, legal settlement excluded",Operating income excluding settlement,reported,7158
+TCS.2025.owner,TCS,2025,owner,5739,USD million,consolidated,T,"Annual IFRS income statement, reported USD columns",Net income after NCI,reported,5739
+TCS.2024.owner,TCS,2024,owner,5542,USD million,consolidated,T,"Annual IFRS income statement, reported USD columns",Net income after NCI,reported,5542
+TCS.2025.equity,TCS,2025,equity,11337,USD million,consolidated,T,"IFRS balance sheet, shareholders' funds and liabilities",Shareholders’ funds,reported,11337
+TCS.2024.equity,TCS,2024,equity,11104,USD million,consolidated,T,"IFRS balance sheet, shareholders' funds and liabilities",Shareholders’ funds,reported,11104
+ASIANPAINT.2025.sales,ASIANPAINT,2025,sales,33905.62,INR crore,consolidated,A,"Note 22A total, PDF 33, reconciles to first three lines PDF 6",Revenue from operations,reported,33905.62
+ASIANPAINT.2024.sales,ASIANPAINT,2024,sales,35494.73,INR crore,consolidated,A,"Note 22A total, PDF 33, reconciles to first three lines PDF 6",Revenue from operations,reported,35494.73
+ASIANPAINT.2025.expense,ASIANPAINT,2025,expense,27899.41,INR crore,consolidated,A,PDF 6 consolidated P&L,Total expenses,reported,27899.41
+ASIANPAINT.2024.expense,ASIANPAINT,2024,expense,27909.75,INR crore,consolidated,A,PDF 6 consolidated P&L,Total expenses,reported,27909.75
+ASIANPAINT.2025.da,ASIANPAINT,2025,da,1026.34,INR crore,consolidated,A,PDF 6 consolidated P&L,Depreciation and amortisation,reported,1026.34
+ASIANPAINT.2024.da,ASIANPAINT,2024,da,853.00,INR crore,consolidated,A,PDF 6 consolidated P&L,Depreciation and amortisation,reported,853.00
+ASIANPAINT.2025.owner,ASIANPAINT,2025,owner,3667.23,INR crore,consolidated,A,PDF 6 consolidated P&L,Profit attributable to owners,reported,3667.23
+ASIANPAINT.2024.owner,ASIANPAINT,2024,owner,5460.23,INR crore,consolidated,A,PDF 6 consolidated P&L,Profit attributable to owners,reported,5460.23
+ASIANPAINT.2025.equity,ASIANPAINT,2025,equity,19399.81,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Equity attributable to owners,reported,19399.81
+ASIANPAINT.2024.equity,ASIANPAINT,2024,equity,18728.30,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Equity attributable to owners,reported,18728.30
+ASIANPAINT.2025.short,ASIANPAINT,2025,short,604.13,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Current borrowings,reported,604.13
+ASIANPAINT.2024.short,ASIANPAINT,2024,short,1052.76,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Current borrowings,reported,1052.76
+ASIANPAINT.2025.long,ASIANPAINT,2025,long,259.62,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Non-current borrowings,reported,259.62
+ASIANPAINT.2024.long,ASIANPAINT,2024,long,54.38,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Non-current borrowings,reported,54.38
+ASIANPAINT.2025.lease_s,ASIANPAINT,2025,lease_s,303.24,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Current lease liabilities,reported,303.24
+ASIANPAINT.2024.lease_s,ASIANPAINT,2024,lease_s,271.95,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Current lease liabilities,reported,271.95
+ASIANPAINT.2025.lease_l,ASIANPAINT,2025,lease_l,1123.30,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Non-current lease liabilities,reported,1123.30
+ASIANPAINT.2024.lease_l,ASIANPAINT,2024,lease_l,1095.29,INR crore,consolidated,A,PDF 5 consolidated balance sheet,Non-current lease liabilities,reported,1095.29
+ASIANPAINT.2025.cfo,ASIANPAINT,2025,cfo,4423.96,INR crore,consolidated,A,PDF 8 operating cash flows,Net operating cash flow,reported,4423.96
+ASIANPAINT.2024.cfo,ASIANPAINT,2024,cfo,6103.60,INR crore,consolidated,A,PDF 8 operating cash flows,Net operating cash flow,reported,6103.60
+ASIANPAINT.2025.exception,ASIANPAINT,2025,exception,363.10,INR crore,consolidated,A,PDF 6 consolidated P&L,Exceptional items,reported,363.10
+TATASTEEL.2025.sales,TATASTEEL,2025,sales,218542.51,INR crore,consolidated,S,F152–153 consolidated income,Revenue from operations,reported,218542.51
+TATASTEEL.2024.sales,TATASTEEL,2024,sales,229170.78,INR crore,consolidated,S,F152–153 consolidated income,Revenue from operations,reported,229170.78
+TATASTEEL.2025.expense,TATASTEEL,2025,expense,211006.34,INR crore,consolidated,S,F152–153 consolidated income,Total expenses,reported,211006.34
+TATASTEEL.2024.expense,TATASTEEL,2024,expense,224254.61,INR crore,consolidated,S,F152–153 consolidated income,Total expenses,reported,224254.61
+TATASTEEL.2025.finance,TATASTEEL,2025,finance,7340.95,INR crore,consolidated,S,F152–153 consolidated income,Finance costs,reported,7340.95
+TATASTEEL.2024.finance,TATASTEEL,2024,finance,7507.57,INR crore,consolidated,S,F152–153 consolidated income,Finance costs,reported,7507.57
+TATASTEEL.2025.owner,TATASTEEL,2025,owner,3420.51,INR crore,consolidated,S,F152–153 consolidated income,Profit attributable to owners,reported,3420.51
+TATASTEEL.2024.owner,TATASTEEL,2024,owner,(4437.44),INR crore,consolidated,S,F152–153 consolidated income,Profit attributable to owners,reported,-4437.44
+TATASTEEL.2025.equity,TATASTEEL,2025,equity,91169.63,INR crore,consolidated,S,F151 balance sheet,Equity attributable to owners,reported,91169.63
+TATASTEEL.2024.equity,TATASTEEL,2024,equity,92035.76,INR crore,consolidated,S,F151 balance sheet,Equity attributable to owners,reported,92035.76
+TATASTEEL.2025.short,TATASTEEL,2025,short,20412.00,INR crore,consolidated,S,F151 balance sheet,Current borrowings,reported,20412.00
+TATASTEEL.2024.short,TATASTEEL,2024,short,29997.19,INR crore,consolidated,S,F151 balance sheet,Current borrowings,reported,29997.19
+TATASTEEL.2025.long,TATASTEEL,2025,long,68551.81,INR crore,consolidated,S,F151 balance sheet,Non-current borrowings,reported,68551.81
+TATASTEEL.2024.long,TATASTEEL,2024,long,51576.73,INR crore,consolidated,S,F151 balance sheet,Non-current borrowings,reported,51576.73
+TATASTEEL.2025.lease_s,TATASTEEL,2025,lease_s,1004.53,INR crore,consolidated,S,F151 balance sheet,Current lease liabilities,reported,1004.53
+TATASTEEL.2024.lease_s,TATASTEEL,2024,lease_s,969.50,INR crore,consolidated,S,F151 balance sheet,Current lease liabilities,reported,969.50
+TATASTEEL.2025.lease_l,TATASTEEL,2025,lease_l,4832.71,INR crore,consolidated,S,F151 balance sheet,Non-current lease liabilities,reported,4832.71
+TATASTEEL.2024.lease_l,TATASTEEL,2024,lease_l,4538.70,INR crore,consolidated,S,F151 balance sheet,Non-current lease liabilities,reported,4538.70
+TATASTEEL.2025.cfo,TATASTEEL,2025,cfo,23511.81,INR crore,consolidated,S,F156 operating cash flows,Net operating cash flow,reported,23511.81
+TATASTEEL.2024.cfo,TATASTEEL,2024,cfo,20300.67,INR crore,consolidated,S,F156 operating cash flows,Net operating cash flow,reported,20300.67
+TATASTEEL.2025.combined_s,TATASTEEL,2025,combined_s,21416.53,INR crore,consolidated,SX,"Current financial liabilities, borrowings",Reported current borrowing aggregate,reported,21416.53
+TATASTEEL.2025.combined_l,TATASTEEL,2025,combined_l,73384.52,INR crore,consolidated,SX,"Non-current financial liabilities, borrowings",Reported non-current borrowing aggregate,reported,73384.52
+MARUTI.2025.sales,MARUTI,2025,sales,1529130,INR million,consolidated,M,"Consolidated P&L I, IV, profit attribution",Revenue from operations,reported,1529130
+MARUTI.2024.sales,MARUTI,2024,sales,1418582,INR million,consolidated,M,"Consolidated P&L I, IV, profit attribution",Revenue from operations,reported,1418582
+MARUTI.2025.expense,MARUTI,2025,expense,1385591,INR million,consolidated,M,"Consolidated P&L I, IV, profit attribution",Total expenses,reported,1385591
+MARUTI.2024.expense,MARUTI,2024,expense,1287813,INR million,consolidated,M,"Consolidated P&L I, IV, profit attribution",Total expenses,reported,1287813
+MARUTI.2025.finance,MARUTI,2025,finance,1942,INR million,consolidated,M,"Consolidated P&L I, IV, profit attribution",Finance costs,reported,1942
+MARUTI.2024.finance,MARUTI,2024,finance,1936,INR million,consolidated,M,"Consolidated P&L I, IV, profit attribution",Finance costs,reported,1936
+MARUTI.2025.owner,MARUTI,2025,owner,145002,INR million,consolidated,M,"Consolidated P&L I, IV, profit attribution",Profit attributable to owners,reported,145002
+MARUTI.2024.owner,MARUTI,2024,owner,134882,INR million,consolidated,M,"Consolidated P&L I, IV, profit attribution",Profit attributable to owners,reported,134882
+MARUTI.2025.equity,MARUTI,2025,equity,962399,INR million,consolidated,M,"Consolidated balance sheet, equity and notes 15, 36",Total equity (no separate NCI row),reported,962399
+MARUTI.2024.equity,MARUTI,2024,equity,856360,INR million,consolidated,M,"Consolidated balance sheet, equity and notes 15, 36",Total equity (no separate NCI row),reported,856360
+MARUTI.2024.short,MARUTI,2024,short,331,INR million,consolidated,M,"Consolidated balance sheet, equity and notes 15, 36",Current borrowings,reported,331
+MARUTI.2025.lease_s,MARUTI,2025,lease_s,284,INR million,consolidated,M,"Consolidated balance sheet, equity and notes 15, 36",Current lease liabilities,reported,284
+MARUTI.2024.lease_s,MARUTI,2024,lease_s,178,INR million,consolidated,M,"Consolidated balance sheet, equity and notes 15, 36",Current lease liabilities,reported,178
+MARUTI.2025.lease_l,MARUTI,2025,lease_l,586,INR million,consolidated,M,"Consolidated balance sheet, equity and notes 15, 36",Non-current lease liabilities,reported,586
+MARUTI.2024.lease_l,MARUTI,2024,lease_l,677,INR million,consolidated,M,"Consolidated balance sheet, equity and notes 15, 36",Non-current lease liabilities,reported,677
+MARUTI.2025.cfo,MARUTI,2025,cfo,161362,INR million,consolidated,M,Consolidated cash flows A,Net operating cash flow,reported,161362
+MARUTI.2024.cfo,MARUTI,2024,cfo,168011,INR million,consolidated,M,Consolidated cash flows A,Net operating cash flow,reported,168011
+BAJAJ-AUTO.2025.sales,BAJAJ-AUTO,2025,sales,50994.55,INR crore,consolidated,B,"Consolidated P&L, expenses net of capitalization",Revenue from operations,reported,50994.55
+BAJAJ-AUTO.2024.sales,BAJAJ-AUTO,2024,sales,44870.43,INR crore,consolidated,B,"Consolidated P&L, expenses net of capitalization",Revenue from operations,reported,44870.43
+BAJAJ-AUTO.2025.expense,BAJAJ-AUTO,2025,expense,41329.95,INR crore,consolidated,B,"Consolidated P&L, expenses net of capitalization",Total expenses,reported,41329.95
+BAJAJ-AUTO.2024.expense,BAJAJ-AUTO,2024,expense,36534.00,INR crore,consolidated,B,"Consolidated P&L, expenses net of capitalization",Total expenses,reported,36534.00
+BAJAJ-AUTO.2025.finance,BAJAJ-AUTO,2025,finance,388.90,INR crore,consolidated,B,"Consolidated P&L, expenses net of capitalization",Finance costs,reported,388.90
+BAJAJ-AUTO.2024.finance,BAJAJ-AUTO,2024,finance,60.36,INR crore,consolidated,B,"Consolidated P&L, expenses net of capitalization",Finance costs,reported,60.36
+BAJAJ-AUTO.2025.owner,BAJAJ-AUTO,2025,owner,7324.73,INR crore,consolidated,B,"Consolidated P&L, expenses net of capitalization",Profit attributable to owners,reported,7324.73
+BAJAJ-AUTO.2024.owner,BAJAJ-AUTO,2024,owner,7708.24,INR crore,consolidated,B,"Consolidated P&L, expenses net of capitalization",Profit attributable to owners,reported,7708.24
+BAJAJ-AUTO.2025.equity,BAJAJ-AUTO,2025,equity,35188.74,INR crore,consolidated,BS,"Consolidated balance sheet, owners and borrowings",Equity attributable to owners,reported,35188.74
+BAJAJ-AUTO.2024.equity,BAJAJ-AUTO,2024,equity,28962.41,INR crore,consolidated,BS,"Consolidated balance sheet, owners and borrowings",Equity attributable to owners,reported,28962.41
+BAJAJ-AUTO.2025.short,BAJAJ-AUTO,2025,short,3153.78,INR crore,consolidated,BS,"Consolidated balance sheet, owners and borrowings",Current borrowings,reported,3153.78
+BAJAJ-AUTO.2024.short,BAJAJ-AUTO,2024,short,1152.57,INR crore,consolidated,BS,"Consolidated balance sheet, owners and borrowings",Current borrowings,reported,1152.57
+BAJAJ-AUTO.2025.long,BAJAJ-AUTO,2025,long,6082.74,INR crore,consolidated,BS,"Consolidated balance sheet, owners and borrowings",Non-current borrowings,reported,6082.74
+BAJAJ-AUTO.2024.long,BAJAJ-AUTO,2024,long,633.33,INR crore,consolidated,BS,"Consolidated balance sheet, owners and borrowings",Non-current borrowings,reported,633.33
+BAJAJ-AUTO.2025.cfo,BAJAJ-AUTO,2025,cfo,(1405.57),INR crore,consolidated,BC,Consolidated cash flows A,Net operating cash flow,reported,-1405.57
+BAJAJ-AUTO.2024.cfo,BAJAJ-AUTO,2024,cfo,6551.53,INR crore,consolidated,BC,Consolidated cash flows A,Net operating cash flow,reported,6551.53
+BAJAJ-AUTO.2025.loans,BAJAJ-AUTO,2025,loans,(9848.16),INR crore,consolidated,BC,Consolidated cash flows A,Change in loans and other assets,reported,-9848.16
+BAJAJ-AUTO.2024.loans,BAJAJ-AUTO,2024,loans,(1210.99),INR crore,consolidated,BC,Consolidated cash flows A,Change in loans and other assets,reported,-1210.99

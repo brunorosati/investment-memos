@@ -1,0 +1,20 @@
+# Version 1.0 | Meaning of a pass
+
+[GP] is the firm's public philosophy. [PMS] is the illustration of its research process. See data/source_register.csv for the exact pages. Source definitions apply as observed in December 2026. No effective date has been inferred. The machine-readable contract is policy/public_pms_v1.json. All choices about accounting implementation, order, industry scope and exceptions are prototype assumptions.
+
+| Rule | Published principle | Implemented decision for research | Challenge |
+|---|---|---|---|
+| DE | Avoid above 1× | (Current plus non-current borrowings plus both lease liabilities) / closing parent equity. Equality passes. No net cash. | A group liability numerator and parent-equity denominator can overstate leverage where minorities are large. Compare consolidated total equity with the analyst. |
+| ROE | Above 15% | Annual profit attributable to owners / mean opening and closing owner equity. Exactly 15% fails. Both equity balances must be positive. | Reported profit may include exceptional items. Reconcile changes in capital and earnings before inference. |
+| Margin | At least 15% | Annual operating profit / positive operating sales. Equality passes. | Exclude other income. Compare the expense blocks below. |
+| Trend | Improving | FY25 minus FY24 operating margin strictly greater than zero, before rounding. | No published window, materiality tolerance or adjustment convention found. |
+| Control | Preference against public enterprises | Verified state control fails. Demonstrable private majority permits proceeding. Missing proof stays under review. | PRIVATE means non-state control proxy for a listed issuer. No legal opinion or inference from company names. |
+| Cash | Cash flow considered [PMS] | Positive consolidated operating cash / positive owner earnings. Nonpositive or missing gives REVIEW. | Group and owner scope differ. Diagnostic only. No minimum conversion rate asserted. |
+
+The sales line is the denominator. Wipro, TCS and Infosys use the disclosed operating line. Wipro includes net operating foreign exchange. For HCLTech, Maruti, Tata Steel and Bajaj Auto subtract total expenses then add back finance costs. This keeps depreciation in costs. Use net expenses after capitalization where reported. For Asian Paints block II excludes depreciation and finance, so subtract II and depreciation separately. This is an EBIT proxy. Other income, exceptional lines below operations and associates are excluded from this bridge. ROE retains reported earnings. TCS uses USD throughout. No currency mixing.
+
+**Evidence gate.** Pending and missing inputs never pass. A verified fail takes precedence over review. Other failures and data gaps remain visible. An invalid source contract stops ingestion. An omitted numeric slot yields review. A bank stops before the six rules. Each advance receives a research file and questions and ends awaiting a person. Diagnostics are separate. The queue has no trading meaning, numeric ranking or automatic override. Order within the group follows the fixed manifest.
+
+**Sensitivity.** Removing leases changes Tata Steel's leverage gate from fail to pass but leaves two failures. A change above 10 bp removes HCLTech. Two consecutive increases remove Wipro on evidence and hold HCLTech for insufficient history. The alternate TCS comparison moves the trend from +0.13 to -0.27 pp. The variants are separate in sensitivity.csv. Capacities of 10, 15 and 25 retain the same two names in this small queue. That observation cannot calibrate a fund size.
+
+**Open work.** Downcycle history, incremental capital returns, pledges, dilution, exceptional income, buybacks, acquisitions, board changes, liquidity, current valuation and correlated exposures need separate research. No credible comparable invested-capital series, normalized tax policy or point-in-time price and share-count series is supplied. No ROIC, valuation or downturn pass is implied. Stop at research preparation even on a complete numeric record.
