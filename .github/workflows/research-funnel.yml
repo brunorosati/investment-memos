@@ -37,10 +37,16 @@ jobs:
           # Published checksum for sqlite3.c: sqlite.org/releaselog/3_53_1.html
           python -c "from hashlib import sha3_256; from pathlib import Path; assert sha3_256(Path('sqlite3.c').read_bytes()).hexdigest() == '414432ae5719f6cdc485f3927e12c7ad107e2b8c6b434e5df2eadb5312bfabb5'"
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          $gcc = 'C:/msys64/mingw64/bin/gcc.exe'
-          & $gcc -O2 -shared '-DSQLITE_API=__declspec(dllexport)' -DSQLITE_ENABLE_COLUMN_METADATA sqlite3.c -o sqlite3.dll -static-libgcc
-          if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          Copy-Item -LiteralPath sqlite3.dll -Destination (Join-Path $env:pythonLocation 'DLLs/sqlite3.dll') -Force
+      - name: Compile the checked source with the runner's x64 toolchain
+        shell: cmd
+        run: |
+          cd /d "%RUNNER_TEMP%\sqlite\sqlite-amalgamation-3530100"
+          for /f "usebackq tokens=*" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do set "VSROOT=%%i"
+          call "%VSROOT%\Common7\Tools\VsDevCmd.bat" -arch=x64 -host_arch=x64
+          if errorlevel 1 exit /b 1
+          cl /nologo /O2 /LD /DSQLITE_ENABLE_COLUMN_METADATA "/DSQLITE_API=__declspec(dllexport)" sqlite3.c /link /OUT:sqlite3.dll
+          if errorlevel 1 exit /b 1
+          copy /Y sqlite3.dll "%pythonLocation%\DLLs\sqlite3.dll"
       - name: Run unit tests and independent arithmetic checks
         run: |
           python -c "import sqlite3; assert sqlite3.sqlite_version == '3.53.1'"
